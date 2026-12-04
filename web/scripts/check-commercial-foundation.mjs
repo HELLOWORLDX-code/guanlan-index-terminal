@@ -1,0 +1,16 @@
+import assert from "node:assert/strict";
+import { existsSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
+const root = resolve(import.meta.dirname, "..");
+const read = (path) => readFileSync(resolve(root, path), "utf8");
+const contains = (text, value, label) => assert.ok(text.includes(value), `${label}: missing ${value}`);
+const shell = read("src/components/TerminalShell.tsx"), css = read("src/app/globals.css"), states = read("src/lib/researchStates.ts"), identity = read("src/lib/indexIdentity.ts"), layout = read("src/app/layout.tsx");
+for (const route of ["dashboard", "valuation", "indices/[code]", "strategy", "backtest", "data", "reports"]) assert.ok(existsSync(resolve(root, "src/app", route, "page.tsx")), `route missing: /${route}`);
+for (const label of ["Dashboard", "Valuation", "Index Research", "Strategy", "Backtest", "Data Center", "Reports"]) contains(shell, label, "navigation");
+for (const required of ["Ctrl + K", "Ctrl + .", "aria-current", "skip-link", "930903", "正式估值未开放", "以下仅解释监测数据，不构成正式估值结论。", "产品证据待核验"]) contains(shell + css + identity, required, "restricted shell contract");
+for (const required of ["forceRender", "searchInputRef", "searchOpenRef", "openSearch", "closeSearch", "flushSync", "if (event.key === \"Escape\" && searchOpenRef.current)", "searchButtonRef.current?.focus({ preventScroll: true })"]) contains(shell, required, "command-search focus contract");
+for (const variant of ["930903", "930903.CSI", "CN.CSI.930903"]) contains(identity, variant, "prohibited identity vector");
+for (const required of ["split(/[.:/_-]+/).includes(\"930903\")", "normalized === \"000922\" || normalized === \"000922.CSI\"", "resolveIndexIdentity", "prohibitedQuery", "activeIdentity"]) contains(identity + shell, required, "identity fail-closed contract");
+for (const token of ["#0B0F14", "#151A22", "#252C38", "prefers-reduced-motion", "translateY(8px)"]) contains(css, token, "design token");
+for (const forbidden of ["linear-gradient", "radial-gradient", "Global Valuation Score 62", "FAIR VALUE", "12.80x"]) assert.ok(!shell.includes(forbidden), `prohibited fabricated content: ${forbidden}`);
+contains(states, "monitoring", "research states"); contains(layout, "观澜指数估值终端", "metadata"); console.log("commercial-foundation static contract: PASS");

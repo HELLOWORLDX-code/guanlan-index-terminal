@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>
+    <ChartExportSource Condition="'$(ChartExportSource)' == ''">..\..\Controls\DailyChartExport.cs</ChartExportSource>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="$(ChartExportSource)" Link="DailyChartExport.cs" /></ItemGroup>
+  <ItemGroup><Compile Include="..\..\Services\ResearchChartResponse.cs" Link="ResearchChartResponse.cs" /></ItemGroup>
+</Project>

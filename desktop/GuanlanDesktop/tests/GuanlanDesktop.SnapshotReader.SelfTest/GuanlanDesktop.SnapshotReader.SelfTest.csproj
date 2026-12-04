@@ -1,0 +1,107 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Models\LocalCatalogEntry.cs" Link="Models\LocalCatalogEntry.cs" />
+    <Compile Include="..\..\Models\VerifiedCatalogBrowseRow.cs" Link="Models\VerifiedCatalogBrowseRow.cs" />
+    <Compile Include="..\..\Models\LocalCatalogSnapshotResult.cs" Link="Models\LocalCatalogSnapshotResult.cs" />
+    <Compile Include="..\..\Models\IndexResearchProfile.cs" Link="Models\IndexResearchProfile.cs" />
+    <Compile Include="..\..\Models\LocalMonitoringStatusSnapshotResult.cs" Link="Models\LocalMonitoringStatusSnapshotResult.cs" />
+    <Compile Include="..\..\Models\LocalMonitoringMarketSnapshotResult.cs" Link="Models\LocalMonitoringMarketSnapshotResult.cs" />
+    <Compile Include="..\..\Models\LocalMonitoringAuditResult.cs" Link="Models\LocalMonitoringAuditResult.cs" />
+    <Compile Include="..\..\Models\LocalMonitoringAuditCheckpointResult.cs" Link="Models\LocalMonitoringAuditCheckpointResult.cs" />
+    <Compile Include="..\..\Models\LocalHistoricalPriceSnapshot.cs" Link="Models\LocalHistoricalPriceSnapshot.cs" />
+    <Compile Include="..\..\Models\LocalHistoricalCoverageSnapshot.cs" Link="Models\LocalHistoricalCoverageSnapshot.cs" />
+    <Compile Include="..\..\Models\LocalMetricCoverageSnapshot.cs" Link="Models\LocalMetricCoverageSnapshot.cs" />
+    <Compile Include="..\..\Models\LocalRetainedMetricAuditSnapshot.cs" Link="Models\LocalRetainedMetricAuditSnapshot.cs" />
+    <Compile Include="..\..\Models\LocalRetainedMetricObservationSnapshot.cs" Link="Models\LocalRetainedMetricObservationSnapshot.cs" />
+    <Compile Include="..\..\Models\LocalResearchEvidenceSnapshot.cs" Link="Models\LocalResearchEvidenceSnapshot.cs" />
+    <Compile Include="..\..\Models\LocalCandidateCollectionStatus.cs" Link="Models\LocalCandidateCollectionStatus.cs" />
+    <Compile Include="..\..\Models\AutomaticAssessmentPlan.cs" Link="Models\AutomaticAssessmentPlan.cs" />
+    <Compile Include="..\..\Models\AssessmentModelDefinition.cs" Link="Models\AssessmentModelDefinition.cs" />
+    <Compile Include="..\..\Models\AssessmentEvidenceRequirementRow.cs" Link="Models\AssessmentEvidenceRequirementRow.cs" />
+    <Compile Include="..\..\Models\ResearchEvidenceRequirementRow.cs" Link="Models\ResearchEvidenceRequirementRow.cs" />
+    <Compile Include="..\..\Models\AutomaticAssessmentResult.cs" Link="Models\AutomaticAssessmentResult.cs" />
+    <Compile Include="..\..\Models\DataCompletionBrowseRow.cs" Link="Models\DataCompletionBrowseRow.cs" />
+    <Compile Include="..\..\Models\HistoricalMetricPercentile.cs" Link="Models\HistoricalMetricPercentile.cs" />
+    <Compile Include="..\..\Models\PointInTimeBacktest.cs" Link="Models\PointInTimeBacktest.cs" />
+    <Compile Include="..\..\Services\CurrentUserDpapi.cs" Link="Services\CurrentUserDpapi.cs" />
+    <Compile Include="..\..\Services\LocalCatalogSnapshotReader.cs" Link="Services\LocalCatalogSnapshotReader.cs" />
+    <Compile Include="..\..\Services\LocalMonitoringStatusSnapshotReader.cs" Link="Services\LocalMonitoringStatusSnapshotReader.cs" />
+    <Compile Include="..\..\Services\MonitoringStatusPresentation.cs" Link="Services\MonitoringStatusPresentation.cs" />
+    <Compile Include="..\..\Services\MonitoringProjectionConsistency.cs" Link="Services\MonitoringProjectionConsistency.cs" />
+    <Compile Include="..\..\Services\LocalMonitoringMarketSnapshotReader.cs" Link="Services\LocalMonitoringMarketSnapshotReader.cs" />
+    <Compile Include="..\..\Services\LocalMonitoringAuditReader.cs" Link="Services\LocalMonitoringAuditReader.cs" />
+    <Compile Include="..\..\Services\LocalMonitoringAuditCheckpointReader.cs" Link="Services\LocalMonitoringAuditCheckpointReader.cs" />
+    <Compile Include="..\..\Services\MonitoringAuditDisplay.cs" Link="Services\MonitoringAuditDisplay.cs" />
+    <Compile Include="..\..\Services\MonitoringRolloutGate.cs" Link="Services\MonitoringRolloutGate.cs" />
+    <Compile Include="..\..\Services\LocalHistoricalPriceSnapshotReader.cs" Link="Services\LocalHistoricalPriceSnapshotReader.cs" />
+    <Compile Include="..\..\Services\LocalCatalogHistoricalPriceSnapshotReader.cs" Link="Services\LocalCatalogHistoricalPriceSnapshotReader.cs" />
+    <Compile Include="..\..\Services\LocalHistoricalCoverageSnapshotReader.cs" Link="Services\LocalHistoricalCoverageSnapshotReader.cs" />
+    <Compile Include="..\..\Services\LocalMetricCoverageSnapshotReader.cs" Link="Services\LocalMetricCoverageSnapshotReader.cs" />
+    <Compile Include="..\..\Services\LocalRetainedMetricAuditReader.cs" Link="Services\LocalRetainedMetricAuditReader.cs" />
+    <Compile Include="..\..\Services\LocalRetainedMetricObservationSnapshotReader.cs" Link="Services\LocalRetainedMetricObservationSnapshotReader.cs" />
+    <Compile Include="..\..\Services\LocalRuntimeMetricCoverageSnapshotReader.cs" Link="Services\LocalRuntimeMetricCoverageSnapshotReader.cs" />
+    <Compile Include="..\..\Services\LocalResearchEvidenceSnapshotReader.cs" Link="Services\LocalResearchEvidenceSnapshotReader.cs" />
+    <Compile Include="..\..\Services\LocalResearchEvidenceImportGateway.cs" Link="Services\LocalResearchEvidenceImportGateway.cs" />
+    <Compile Include="..\..\Services\LocalResearchQuestionRouter.cs" Link="Services\LocalResearchQuestionRouter.cs" />
+    <Compile Include="..\..\Services\LocalWatchlistService.cs" Link="Services\LocalWatchlistService.cs" />
+    <Compile Include="..\..\Services\VerifiedCatalogSearch.cs" Link="Services\VerifiedCatalogSearch.cs" />
+    <Compile Include="..\..\Services\GlobalResearchSearch.cs" Link="Services\GlobalResearchSearch.cs" />
+    <Compile Include="..\..\Services\VerifiedCatalogResearchTaxonomy.cs" Link="Services\VerifiedCatalogResearchTaxonomy.cs" />
+    <Compile Include="..\..\Services\AutomaticAssessmentPlanner.cs" Link="Services\AutomaticAssessmentPlanner.cs" />
+    <Compile Include="..\..\Services\AssessmentEvidenceMatrixPlanner.cs" Link="Services\AssessmentEvidenceMatrixPlanner.cs" />
+    <Compile Include="..\..\Services\ResearchEvidenceRequirementMatrixPlanner.cs" Link="Services\ResearchEvidenceRequirementMatrixPlanner.cs" />
+    <Compile Include="..\..\Services\DataCompletionPlanner.cs" Link="Services\DataCompletionPlanner.cs" />
+    <Compile Include="..\..\Services\AssessmentModelRegistry.cs" Link="Services\AssessmentModelRegistry.cs" />
+    <Compile Include="..\..\Services\AssessmentRoutingPolicy.cs" Link="Services\AssessmentRoutingPolicy.cs" />
+    <Compile Include="..\..\Services\AutomaticAssessmentEngine.cs" Link="Services\AutomaticAssessmentEngine.cs" />
+    <Compile Include="..\..\Services\HistoricalMetricPercentileCalculator.cs" Link="Services\HistoricalMetricPercentileCalculator.cs" />
+    <Compile Include="..\..\Services\PointInTimeBacktestEngine.cs" Link="Services\PointInTimeBacktestEngine.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\..\Configuration\local-snapshot-trust-anchor.json" Link="Configuration\local-snapshot-trust-anchor.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\catalog_snapshot\catalog.snapshot.json" Link="Configuration\catalog_snapshot\catalog.snapshot.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\catalog_snapshot\snapshot-manifest.json" Link="Configuration\catalog_snapshot\snapshot-manifest.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\local-catalog-history-trust-anchor.json" Link="Configuration\local-catalog-history-trust-anchor.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\catalog_history_snapshot\catalog-history.snapshot.json" Link="Configuration\catalog_history_snapshot\catalog-history.snapshot.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\catalog_history_snapshot\catalog-history-manifest.json" Link="Configuration\catalog_history_snapshot\catalog-history-manifest.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\assessment-model-registry.v1.json" Link="Configuration\assessment-model-registry.v1.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\assessment-model-registry-trust-anchor.json" Link="Configuration\assessment-model-registry-trust-anchor.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\assessment-routing-policy.v1.json" Link="Configuration\assessment-routing-policy.v1.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\assessment-routing-policy-trust-anchor.json" Link="Configuration\assessment-routing-policy-trust-anchor.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\local-retained-metric-audit-trust-anchor.json" Link="Configuration\local-retained-metric-audit-trust-anchor.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\retained_metric_audit\retained-metric-audit.snapshot.json" Link="Configuration\retained_metric_audit\retained-metric-audit.snapshot.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="..\..\Configuration\retained_metric_audit\retained-metric-audit-manifest.json" Link="Configuration\retained_metric_audit\retained-metric-audit-manifest.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>

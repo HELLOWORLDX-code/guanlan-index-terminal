@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Models\LocalCatalogEntry.cs" Link="Models\LocalCatalogEntry.cs" />
+    <Compile Include="..\..\Models\ScreenshotIndexResearchRequestRow.cs" Link="Models\ScreenshotIndexResearchRequestRow.cs" />
+    <Compile Include="..\..\Services\ScreenshotIndexResearchRequests.cs" Link="Services\ScreenshotIndexResearchRequests.cs" />
+  </ItemGroup>
+</Project>

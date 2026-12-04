@@ -1,0 +1,12 @@
+using GuanlanDesktop.Services;
+var shortHistory = ResearchChartAvailability.Count(Enumerable.Repeat((false, true), 21));
+if (shortHistory != new ResearchChartAvailability.Coverage(0,21,0)) throw new Exception("Short history misclassified");
+var missing = ResearchChartAvailability.Count(Enumerable.Repeat((false,false), 21));
+if (missing != new ResearchChartAvailability.Coverage(0,0,21)) throw new Exception("Missing history misclassified");
+var rendered = ResearchChartAvailability.Count(Enumerable.Repeat((true,true), 21));
+if (rendered != new ResearchChartAvailability.Coverage(21,0,0)) throw new Exception("Rendered rows misclassified");
+var mixed = ResearchChartAvailability.Count(new[]{(true,true),(false,true),(false,false)});
+if (mixed != new ResearchChartAvailability.Coverage(1,1,1)) throw new Exception("Mixed history misclassified");
+if (ResearchChartAvailability.Count([]) != new ResearchChartAvailability.Coverage(0,0,0)) throw new Exception("Empty history");
+if (shortHistory.Label.Contains("缺失") || !shortHistory.Label.Contains("21")) throw new Exception("Misleading copy");
+Console.WriteLine("PASS 6 chart availability checks");

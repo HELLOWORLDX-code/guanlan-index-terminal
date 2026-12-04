@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Models\LocalRuntimeMetricObservationSnapshot.cs" Link="Models\LocalRuntimeMetricObservationSnapshot.cs" />
+    <Compile Include="..\..\Services\MonitoringMetricPresentation.cs" Link="Services\MonitoringMetricPresentation.cs" />
+    <Compile Include="..\..\Models\LocalCatalogEntry.cs" Link="Models\LocalCatalogEntry.cs" />
+    <Compile Include="..\..\Models\VerifiedCatalogBrowseRow.cs" Link="Models\VerifiedCatalogBrowseRow.cs" />
+    <Compile Include="..\..\Models\LocalMonitoringMarketSnapshotResult.cs" Link="Models\LocalMonitoringMarketSnapshotResult.cs" />
+    <Compile Include="..\..\Services\VerifiedCatalogMarketPresentation.cs" Link="Services\VerifiedCatalogMarketPresentation.cs" />
+  </ItemGroup>
+</Project>

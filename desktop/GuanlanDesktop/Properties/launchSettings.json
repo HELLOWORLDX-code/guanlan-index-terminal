@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "GuanlanDesktop (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "GuanlanDesktop (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

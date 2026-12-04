@@ -1,0 +1,22 @@
+{
+  "version": "guanlan-history-chart-v1",
+  "minSamples": 60,
+  "quantiles": [10, 30, 50, 70, 90],
+  "defaultWeights": {"pe_ttm": 0.4, "pb": 0.35, "dividend_yield": 0.25},
+  "indexWeights": {},
+  "levels": [
+    {"ceiling": 10, "label": "极度低估", "color": "#36B59D"},
+    {"ceiling": 30, "label": "低估", "color": "#65AF9A"},
+    {"ceiling": 70, "label": "合理", "color": "#8493A6"},
+    {"ceiling": 90, "label": "高估", "color": "#CC8585"},
+    {"ceiling": 100, "label": "极度高估", "color": "#DC636B"}
+  ],
+  "details": [
+    {"ceiling": 10, "label": "极度低估"}, {"ceiling": 20, "label": "明显低估"},
+    {"ceiling": 30, "label": "轻度低估"}, {"ceiling": 45, "label": "合理偏低"},
+    {"ceiling": 55, "label": "估值中性"}, {"ceiling": 70, "label": "合理偏高"},
+    {"ceiling": 80, "label": "轻度高估"}, {"ceiling": 90, "label": "明显高估"},
+    {"ceiling": 100, "label": "极度高估"}
+  ],
+  "theme": {"darkBackground": "#151A22", "lightBackground": "#F7F9FC", "fillOpacity": 0.12}
+}
